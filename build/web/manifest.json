@@ -1,0 +1,35 @@
+{
+    "name": "GatiMitra",
+    "short_name": "GatiMitra",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F5F6F3",
+    "theme_color": "#2A4E46",
+    "description": "Preventive mobility and cognitive wellness companion for Indian seniors and caregivers.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

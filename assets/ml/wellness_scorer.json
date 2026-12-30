@@ -1,0 +1,52 @@
+{
+  "model_version": "gm-logreg-v1",
+  "source": "synthetic_sppb_duogait_400",
+  "features": [
+    "gait_speed_mps",
+    "cadence_spm",
+    "symmetry_pct",
+    "stride_cv_pct",
+    "reaction_ms",
+    "digit_span_max",
+    "dual_task_cost_pct"
+  ],
+  "means": {
+    "gait_speed_mps": 0.8795,
+    "cadence_spm": 97.5004,
+    "symmetry_pct": 88.6892,
+    "stride_cv_pct": 5.417,
+    "reaction_ms": 508.0555,
+    "digit_span_max": 4.4719,
+    "dual_task_cost_pct": 16.8003
+  },
+  "stds": {
+    "gait_speed_mps": 0.2152,
+    "cadence_spm": 12.469,
+    "symmetry_pct": 6.9847,
+    "stride_cv_pct": 2.8728,
+    "reaction_ms": 135.2597,
+    "digit_span_max": 1.1669,
+    "dual_task_cost_pct": 9.4806
+  },
+  "weights": {
+    "gait_speed_mps": 0.748,
+    "cadence_spm": 0.6118,
+    "symmetry_pct": 0.7739,
+    "stride_cv_pct": -0.837,
+    "reaction_ms": -0.8293,
+    "digit_span_max": 0.6066,
+    "dual_task_cost_pct": -0.8434
+  },
+  "bias": -0.0423,
+  "thresholds": {
+    "green_min": 75,
+    "amber_min": 50
+  },
+  "metrics": {
+    "n_samples": 400,
+    "train_accuracy": 1.0,
+    "train_auc": 1.0,
+    "test_accuracy": 1.0,
+    "test_auc": 1.0
+  }
+}
